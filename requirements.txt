@@ -1,0 +1,6 @@
+streamlit
+fastapi
+uvicorn
+python-dotenv
+openai
+# sqlite3 is included with Python's standard library.
